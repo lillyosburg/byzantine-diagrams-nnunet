@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "Custom nnU-Net Trainers for Diagram Recognition in Byzantine Manuscripts"
+type: software
+license: MIT
+
+authors:
+  - family-names: Osburg
+    given-names: Lilly
+
+abstract: >
+  This repository contains custom nnU-Net trainers developed for
+  the research presented in the ICDAR HIP 2026 paper "Diagram Recognition
+  for Byzantine Manuscripts Using a Pretrained nnU-Net".
+  The implementation builds upon nnU-Net v2 and incorporates a
+  masked pretraining approach proposed by He et al. to investigate
+  the application of pretrained nnU-Net models to handwritten diagram
+  recognition in Byzantine manuscripts.
+
+keywords:
+  - Byzantine manuscripts
+  - diagram recognition
+  - nnU-Net
+  - deep learning
+  - image segmentation
+  - digital humanities
+  - masked pretraining
+
+repository-code: "https://github.com/lillyosburg/byzantine-diagrams-nnunet"
+
+references:
+  - type: article
+    authors:
+      - family-names: Isensee
+        given-names: F.
+      - family-names: Jaeger
+        given-names: P. F.
+      - family-names: Kohl
+        given-names: S. A. A.
+      - family-names: Petersen
+        given-names: J.
+      - family-names: Maier-Hein
+        given-names: K. H.
+    title: "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation"
+    journal: Nature Methods
+    volume: "18"
+    issue: "2"
+    pages: "203-211"
+    year: 2021
+    doi: "10.1038/s41592-020-01008-z"
+
+  - type: article
+    authors:
+      - family-names: He
+        given-names: Q.
+      - family-names: Cui
+        given-names: X.
+      - family-names: Fei
+        given-names: Q.
+      - family-names: Xiong
+        given-names: W.
+      - family-names: Pang
+        given-names: Y.
+      - family-names: Liu
+        given-names: W.
+      - family-names: Chen
+        given-names: Z.
+      - family-names: Hou
+        given-names: F.
+    title: "Masked pretraining of U-Net for ultrasound image segmentation"
+    journal: Scientific Reports
+    volume: "15"
+    issue: "1"
+    pages: "31713"
+    year: 2025
+    doi: "10.1038/s41598-025-11688-2"
+
+version: 1.0.0
